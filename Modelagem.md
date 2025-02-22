@@ -6,7 +6,7 @@ Será mostrado a modelagem dos processos de negócio para o aplicativo.
 ## Processos: 
 
 ## 1)Cadastro do Gerente
-    ### Para cadastrar o Gerente é preciso fornecer o nome, CPF, filial que ele esta associado, e senha.
+ ### Para cadastrar o Gerente é preciso fornecer o nome, CPF, filial que ele esta associado, e senha.
 O gerente consegue cadastrar outros gerentes. 
 ![image](https://github.com/user-attachments/assets/236fcce8-22e8-429d-a743-d68d3c62bda0)
 
@@ -23,7 +23,7 @@ O gerente consegue cadastrar outros gerentes.
 ![image](https://github.com/user-attachments/assets/f4a18057-ad70-4fab-b2c1-7d1a34faa625)
 
 ## 5)Cadastro do cartão
- ###   O cadastro do cartão pode ser feito em 2 cenários: quando o cliente altera sua conta e assim pode alterar seus cartões disponíveis ou, ao fazer um pedido, se ele não houver cartão cadastrado, é solicitado que ele cadastre um cartão. 
+ ### O cadastro do cartão pode ser feito em 2 cenários: quando o cliente altera sua conta e assim pode alterar seus cartões disponíveis ou, ao fazer um pedido, se ele não houver cartão cadastrado, é solicitado que ele cadastre um cartão. 
 ![image](https://github.com/user-attachments/assets/33f908c3-1a11-422d-9c03-46415d5a4478)
 
 ## 6)Processo de alterar conta
@@ -40,6 +40,7 @@ O gerente consegue cadastrar outros gerentes.
 
 ## 9)Processo de faturamento
     O Gerente solicita de quais filiais ele deseja ver o faturamento e, se ele for gerente da filial,terá acesso ao resultado, caso contrário receberá uma mensagem de que não pode ver o faturamento.
+![image](https://github.com/user-attachments/assets/bf043d2e-6f0e-40b9-a2a9-f25cfd3e138b)
 
 ## 10)Processo de NPS
    ###Para realizar a avaliação do pedido, o cliente entra na plataforma após a compra e, se sua avaliação for construtiva, ela é publicada com sucesso, caso contrário é rejeitada.
