@@ -1,3 +1,9 @@
+##Integrantes
+Beatriz Manaia Lourenço Berto
+Henrique Hodel Babler
+Marjorie Luize Martins Costa
+Matheus Ferreira de Freitas
+
 # Projeto Food FEI 
 
 ### Food FEI será um aplicativo de drive thru de lanches que une o cliente à filial mais próxima a ele. 
