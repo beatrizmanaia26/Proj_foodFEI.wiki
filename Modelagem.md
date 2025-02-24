@@ -71,6 +71,7 @@ Será mostrado a modelagem dos processos de negócio para o aplicativo.
 
 ## 12) Alterar o pedido (gerente)
    ### Para alterar o pedido, se você for o gerente é preciso escolher o que você deseja (cancelar ou alterar), então envia ao sistema, caso seja cancelamento o sistema irá notificar o cliente que foi cancelado, caso seja alteração o sistema irá notificar que o cliente pode escolher entre mudar o item (por algum semelhante selecionado pelo gerente) ou cancelá-lo e receber o valor de volta, depois é devolvido a plataforma.  
+![image](https://github.com/user-attachments/assets/a39cb431-cbed-42c4-b3a8-99f6a76f08ba)
 
 
 
