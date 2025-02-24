@@ -39,20 +39,20 @@ O gerente consegue cadastrar outros gerentes.
   ### Para mudar a conta é preciso fornecer o campo que deseja modificar e caso os dados inseridos sejam válidos a solicitação é aceita e armazenada no banco de dados. Tanto gerentes quanto clientes podem usufruir deste processo para alterar suas distintas contas.
 ![image](https://github.com/user-attachments/assets/bd1f01ae-97b5-43fe-aa48-057c679f7707)
 
-##7)Processo de alterar produto
+## 7)Processo de alterar produto
   ### Este processo pode ser realizado pelo gerente e é constituído por ao escolher um determinado produto, alterar os campos desejados do mesmo e salvar no banco de dados.
 ![image](https://github.com/user-attachments/assets/71b18bcb-69aa-4a95-b321-aa9e91cfcfd5)
 
 ## 8)Processo de venda/compra 
- ### O cliente vai selecionar todos os itens que deseja, no qual só aparecera se estiver disponivel, após terminar colocar todos os itens no carrinho, ele ira escolher qual cartão cadastrado vai usar ou adicionar um outro cartão(obrigatorio caso não tenha cartão cadastrado), realizara o pagamento, com isso será reservado os itens no estoque da filial mais proxima e notificado ao cliente para buscar
+ ### O cliente vai selecionar todos os itens que deseja, no qual só aparecera se estiver disponivel, após terminar colocar todos os itens no carrinho, ele ira escolher qual cartão cadastrado vai usar ou adicionar um outro cartão(obrigatorio caso não tenha cartão cadastrado), realizara o pagamento, com isso será reservado os itens no estoque da filial mais próxima e notificado ao cliente para buscar
 ![image](https://github.com/user-attachments/assets/3a10bf0f-8921-4cb4-af33-82a81d8e928f)
 
 ## 9)Processo de faturamento
-    O Gerente solicita de quais filiais ele deseja ver o faturamento e, se ele for gerente da filial,terá acesso ao resultado, caso contrário receberá uma mensagem de que não pode ver o faturamento.
+    ### O Gerente solicita de quais filiais ele deseja ver o faturamento e, se ele for gerente da filial, terá acesso ao resultado, caso contrário receberá uma mensagem de que não pode ver o faturamento.
 ![image](https://github.com/user-attachments/assets/bf043d2e-6f0e-40b9-a2a9-f25cfd3e138b)
 
 ## 10)Processo de NPS
-   ###Para realizar a avaliação do pedido, o cliente entra na plataforma após a compra e, se sua avaliação for construtiva, ela é publicada com sucesso, caso contrário é rejeitada.
+   ### Para realizar a avaliação do pedido, o cliente entra na plataforma após a compra e, se sua avaliação for construtiva, ela é publicada com sucesso, caso contrário é rejeitada.
 ![image](https://github.com/user-attachments/assets/fecb8916-e8ba-4fcb-bad7-af72f165dac4)
 
 ## 11)Processo de alterar o pedido (cliente)
