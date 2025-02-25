@@ -47,7 +47,7 @@ Será mostrado a modelagem dos processos de negócio para o aplicativo.
 ## 7) Alterar produto
   ### Este processo pode ser realizado pelo gerente e é constituído por ao escolher um determinado produto, alterar os campos desejados do mesmo e salvar no banco de dados.
 
-![image](https://github.com/user-attachments/assets/71b18bcb-69aa-4a95-b321-aa9e91cfcfd5)
+![image](https://github.com/user-attachments/assets/c091c1ca-e20d-45ac-80f7-0df751fda8fd)
 
 ## 8)Processo de venda/compra 
  ### O cliente vai selecionar todos os itens que deseja, no qual só aparecera se estiver disponível, após terminar colocar todos os itens no carrinho, ele ira escolher qual cartão cadastrado vai usar ou adicionar um outro cartão(obrigatório caso não tenha cartão cadastrado), realizara o pagamento, com isso será reservado os itens no estoque da filial mais próxima e notificado ao cliente para buscar.
