@@ -49,15 +49,16 @@ Será mostrado a modelagem dos processos de negócio para o aplicativo.
 
 ![image](https://github.com/user-attachments/assets/c091c1ca-e20d-45ac-80f7-0df751fda8fd)
 
-## 8)Processo de venda/compra 
+## 8)Processo de faturamento
+### O Gerente solicita de quais filiais ele deseja ver o faturamento e, se ele for gerente da filial, terá acesso ao resultado, caso contrário receberá uma mensagem de que não pode ver o faturamento.
+
+![image](https://github.com/user-attachments/assets/bf043d2e-6f0e-40b9-a2a9-f25cfd3e138b)
+
+## 9)Processo de venda/compra 
  ### O cliente vai selecionar todos os itens que deseja, no qual só aparecera se estiver disponível, após terminar colocar todos os itens no carrinho, ele ira escolher qual cartão cadastrado vai usar ou adicionar um outro cartão(obrigatório caso não tenha cartão cadastrado), realizara o pagamento, com isso será reservado os itens no estoque da filial mais próxima e notificado ao cliente para buscar.
 
 ![image](https://github.com/user-attachments/assets/3a10bf0f-8921-4cb4-af33-82a81d8e928f)
 
-## 9)Processo de faturamento
-### O Gerente solicita de quais filiais ele deseja ver o faturamento e, se ele for gerente da filial, terá acesso ao resultado, caso contrário receberá uma mensagem de que não pode ver o faturamento.
-
-![image](https://github.com/user-attachments/assets/bf043d2e-6f0e-40b9-a2a9-f25cfd3e138b)
 
 ## 10) NPS
    ### Para realizar a avaliação do pedido, o cliente entra na plataforma após a compra e, se sua avaliação for construtiva, ela é publicada com sucesso, caso contrário é rejeitada.
