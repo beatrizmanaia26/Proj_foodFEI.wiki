@@ -27,5 +27,13 @@ técnica para a coleta de requisitos do seu software:
 
 # Requisitos não funcionais:
 
-## RNF01: Sistema deve validar a veracidade das informações dos cartões cadastrados
+## RNF01: Sistema deve validar a veracidade das informações (senhas, emails, nome, cpf, endereços, cartões) dos usuarios 
+## RNF02: Sistema deve criptografar informações (senhas, emails, nome, cpf, endereços, cartões) dos usuarios
+## RNF03: Sistema deve ter um tempo de resposta de até 3 segundos
+## RNF04: Sistema deve identificar os usuarios(Gerentes e Clientes) por ID
+## RNF05: Sistema estará disponivel 100% do tempo
+## RNF06: As manutenções do Sistema devem ocorrer as 15:00 até 16:00 (horário de brasília)
+## RNF07: O sistema deve ter inforamções internas que explicam cada usualidade do sistema quando mouse repousa sobre seus icones
+## RNF08: Sistema deve seguir todas as normas de LGPD para evitar vazamentos de dados de funcionários e clientes
+
     
