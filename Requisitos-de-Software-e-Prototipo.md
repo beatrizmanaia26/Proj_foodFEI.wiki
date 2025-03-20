@@ -81,15 +81,11 @@ RF10: O sistema deve permitir a alteração de pedido:
 -O cliente pode escolher alterar para: cancelar, trocar ou devolver o pedido.
 -O cliente só pode alterar o pedido até 5 minutos após ele ser solicitado.
 -A solicitação do cliente tem que ser enviado para aprovação do gerente.
+-Dependendo da situação do pedido, o cliente tem a opção de escolher entre outro produto ou reembolso.
 -Se você for gerente é possível escolher alterar o pedido para cancelar ou altera.
 -O gerente pode cancelar o pedido após 1hora e 30 minutos que o cliente não o buscou na filial
 -Gerentes devem aprovar solicitações de alteração de pedidos (troca, cancelamento ou devolução)
--Se o pedido já estiver finalizado ou retirado, o sistema não permite mais alterações.
-
-
-
-
-
+-Se o pedido já estiver finalizado ou retirado, o sistema não permite mais alterações. 
 
 # Requisitos não funcionais:
 
