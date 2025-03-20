@@ -2,28 +2,94 @@
    Escolhemos o Scrum pois ele define de forma mais detalhada o que deve ser feito e temos experiência usando ele.
 
 # Stakeholders
-    -gerentes do estabelecimento 
-    -funcionários do estabelecimento 
-    -clientes
+    gerentes do estabelecimento 
+    funcionários do estabelecimento 
+    clientes
 
-técnica para a coleta de requisitos do seu software: 
+# técnica para a coleta de requisitos do seu software: 
     Questionário, pois gostaríamos de coletar a maior quantidade de informações dos gerentes de todas as filiais para adequar o aplicativo a seus gostos
  No questionário também é mais fácil de registrar as demandas
 
-# Requisitos funcionais:
-     
-## RF01: gerentes devem conseguir cadastrar gerentes no sistema se fornecerem nome, cpf, filial e senha.
-## RF02: gerentes devem conseguir cadastrar filiais no sistema se fornecerem localização, nome, produtos que as filiais terão.
-## RF03:sistema deve permitir que clientes se cadastrem se fornecerem nome, cpf, telefone, endereço, email e senha
-## RF04: sistema deve permitir que cliente e gerente alterem informações das suas contas 
-## RF05: sistema deve permitir a compra e venda de produtos se fornecerem nome, ingredientes e preço
-## RF06: sistema deve permitir a alteração do pedido 
-## RF07: sistema deve permitir que gerentes cadastrem produtos em sias respetivas filiais se fornecerem nome ingredientes preço e imagem
-## RF08: Sistema deve permitir que cliente avalie a compra
-## RF09: Sistema deve permitir que usuário cadastre vários cartões
-## RF10: Sistema deve permitir que gerentes vejam o faturamento de suas filiais
-## RF11: Sistema deve permitir que gerente e cliente alterem o pedido
-## RF12: Sistema deve permitir que clientes avaliem a compra
+#Requisito funcional 
+RF01: O sistema deve permitir o cadastro de gerentes, clientes e filiais
+
+# Regras de negócio:
+- Somente gerentes podem cadastrar gerentes e filiais
+- Para cadastrar gerentes é preciso informar  nome, cpf, filial e senha.
+- Para cadastrar filiais é necessário fornecer localização, nome, produtos que as filiais terão.
+- Se o usuário não for gerente, o sistema deve bloquear o cadastro de novos gerentes ou filiais.
+- Para cadastrar clientes é preciso fornecer nome, cpf, telefone, endereço, email e senha.
+
+#Requisito funcional 
+RF02: O sistema deve permitir o cadastro de produtos nas filiais
+
+#Regra de negócio:
+-Gerentes só podem cadastrem produtos em suas respectivas filiais se fornecerem nome ingredientes preço e imagem.
+
+#Requisito funcional:
+RF03: Sistema deve permitir a alteração do produto
+
+#Regra de negócio:
+-Para alterar o produto é preciso que você seja o gerente da filial onde ele esta cadastrado
+
+#Requisito funcional:
+RF04: O sistema deve permitir a compra de produtos 
+
+#Regra de negócio:
+-Para comprar um produto ele deve estar em uma filial próxima a localização desejada pelo cliente
+
+#Requisito funcional:
+RF05: Sistema deve permitir que usuário cadastre vários cartões
+
+#Regra de negócio:
+-O cartão só é cadastrado se seus dados forem validos.
+
+#Requisito funcional:
+RF06: O sistema deve permitir que cliente e gerente alterem informações das suas contas 
+
+#Regra de Negócio:
+-Se você for cliente, só pode alterar informações dos cartões, senha, sua localização.
+-Se você for gerente, pode alterar a filial que você é responsável.
+
+#Requisito funcional:
+RF07: O sistema deve permitir a visualização de faturamento
+
+#Regra de negócio:
+-Somente gerentes podem acessar o faturamento das filiais que ele é responsável
+
+#Requisito funcional
+RF08: O sistema deve permitir a compra e venda de produtos
+
+#Regra de negócio:
+-O pedido só pode ser efetuado se tiver algum cartão cadastrado.
+-Para comprar um produto é preciso ter conta cadastrada previamente
+-Para que um produto fique disponível para venda, deve possuir todas as informações necessárias(nome, ingredientes, preço e imagem)
+-O produto tem que ter ingredientes na validade para estar disponível
+-Produtos incompletos ou sem estoque ficam indisponíveis para compra.
+
+#Regra funcional:
+RF09: O sistema deve permitir a avaliação da compra 
+
+#Regra de negócio:
+-Para o cliente avaliar a compra ele precisa ter retirado o pedido da filial.
+-Caso a avaliação do cliente seja maldosa o cliente não poderá fazer novas avaliações para qualquer pedido de qualquer filial.
+
+#Requisito funcional:
+RF10: O sistema deve permitir a alteração de pedido:
+
+#Regra de negócio:
+-O cliente pode escolher alterar para: cancelar, trocar ou devolver o pedido.
+-O cliente só pode alterar o pedido até 5 minutos após ele ser solicitado.
+-A solicitação do cliente tem que ser enviado para aprovação do gerente.
+-Se você for gerente é possível escolher alterar o pedido para cancelar ou altera.
+-O gerente pode cancelar o pedido após 1hora e 30 minutos que o cliente não o buscou na filial
+-Gerentes devem aprovar solicitações de alteração de pedidos (troca, cancelamento ou devolução)
+-Se o pedido já estiver finalizado ou retirado, o sistema não permite mais alterações.
+
+
+
+
+
 
 # Requisitos não funcionais:
 
