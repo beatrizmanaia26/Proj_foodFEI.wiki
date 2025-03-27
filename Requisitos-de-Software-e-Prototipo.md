@@ -145,3 +145,24 @@ Sistema deve seguir todas as normas de LGPD para evitar vazamentos de dados de f
 
 ## Requisitos de Software usando técnica de Histórias de Usuário
 
+-Eu como cliente quero me cadastrar na plataforma para fazer pedidos na região que eu escolher, porque economiza meu tempo de espera.
+
+-Eu como gerente quero cadastrar outros gerentes, filiais e produtos na plataforma para conseguirmos controlar as vendas dos produtos por filial, porque um sistema facilitaria a organização interna do estabelecimento. 
+
+-Eu como funcionário quero ter o controle de pedidos a serem retirados para não ocorrer equivoco na retirada.
+
+-Eu como cliente quero fazer pedido de cancelamento de produto, caso tenha efetuado a compra sem querer.
+
+-Eu como gerente quero solicitar alteração de pedido, caso não tenha estoque suficiente.
+
+-Eu como cliente quero fazer pedido de alteração de produto, caso eu tenho clicado em algum item sem querer ou esquecido de selecionar algo do mesmo produto
+
+-Eu como cliente quero comprar produtos de uma filial próxima a mim pois quero poder comer lanches da lanchonete de qualquer lugar.
+
+-Eu como cliente quero poder pagar pelo meu pedido com cartões ou pix, porque são os métodos mais atuais de pagamento.
+
+-Eu como gerente quero poder alterar s informações da minha conta, porque quero que ela esteja sempre atualizada.
+
+-Eu como gerente quero acessar o faturamento das minhas filiais, porque facilita o monitoramento das faturas.
+
+-Eu como cliente quero poder avaliar minha compra porque facilitaria a melhoria do atendimento do estabelecimento.
