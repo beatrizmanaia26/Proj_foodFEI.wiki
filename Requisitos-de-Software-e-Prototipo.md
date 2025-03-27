@@ -83,6 +83,7 @@ RF08: O sistema deve permitir a compra e venda de produtos
 
 #Regras de negócio:
 - O pedido só pode ser efetuado se tiver algum cartão cadastrado.  
+- O pagamento do pedido pode ser feito por: débito, crédito ou pix
 - Para comprar um produto, é preciso ter conta cadastrada previamente.  
 - Para que um produto fique disponível para venda, deve possuir todas as informações necessárias (nome, ingredientes, preço e imagem).  
 - O produto tem que ter ingredientes na validade para estar disponível.  
