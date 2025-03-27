@@ -1,12 +1,17 @@
-# Modelo de processo de software para o desenvolvimento do software.
+#Modelo de processo de software para o desenvolvimento do software.
 Escolhemos o Scrum pois ele define de forma mais detalhada o que deve ser feito e temos experiência usando ele.
 
-# Stakeholders
-gerentes do estabelecimento  
-funcionários do estabelecimento  
-clientes  
+#Stakeholders
+gerentes do estabelecimento:
+    - tem seu trabalho facilitado ao passo que conseguem cadastrar filiais e produtos, além de ver de maneira organizada os faturamentos de suas filiais, a plataforma também é um local que reúne as indagações dos clientes (solicitação de troca de cancelamento do pedido).
 
-# técnica para a coleta de requisitos do seu software:
+funcionários do estabelecimento:
+    - conseguem controlar as retiradas dos pedidos nas filiais.
+
+clientes:
+    - tem um local para fazer seus pedidos de acordo com sua localização atual, ou de preferência, e conseguem interagir com os gerentes por meio de formulários.
+
+#técnica para a coleta de requisitos do seu software:
 Questionário, pois gostaríamos de coletar a maior quantidade de informações dos gerentes de todas as filiais para adequar o aplicativo aos gostos deles.  
 No questionário também é mais fácil de registrar as demandas.
 
@@ -109,7 +114,7 @@ RF10: O sistema deve permitir a alteração de pedido
 
 ---
 
-# Requisitos não funcionais:
+#Requisitos não funcionais:
 
 ## RNF01: 
 Sistema deve validar a veracidade das informações (senhas, emails, nome, cpf, endereços, cartões) dos usuários.
@@ -134,3 +139,8 @@ O sistema deve ter informações internas que explicam cada funcionalidade do si
 
 ## RNF08: 
 Sistema deve seguir todas as normas de LGPD para evitar vazamentos de dados de funcionários e clientes.
+
+---
+
+## Requisitos de Software usando técnica de Histórias de Usuário
+
