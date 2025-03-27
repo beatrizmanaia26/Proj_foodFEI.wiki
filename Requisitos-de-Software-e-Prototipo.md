@@ -44,17 +44,10 @@ RF03: Sistema deve permitir a alteração do produto
 - Para alterar o produto, é preciso que o usuário seja o gerente da filial onde ele está cadastrado.
 
 ---
-
-#Requisito funcional:
-RF04: O sistema deve permitir a compra de produtos
-
-#Regra de negócio:
-- Para comprar um produto, ele deve estar em uma filial próxima à localização desejada pelo cliente.
-
 ---
 
 #Requisito funcional:
-RF05: Sistema deve permitir que o usuário cadastre vários cartões
+RF04: Sistema deve permitir que o usuário cadastre vários cartões
 
 #Regra de negócio:
 - O cartão só é cadastrado se seus dados forem válidos.
@@ -62,7 +55,7 @@ RF05: Sistema deve permitir que o usuário cadastre vários cartões
 ---
 
 #Requisito funcional:
-RF06: O sistema deve permitir que cliente e gerente alterem informações das suas contas
+RF05: O sistema deve permitir que cliente e gerente alterem informações das suas contas
 
 #Regra de negócio:
 - Se você for cliente, só pode alterar informações dos cartões, senha e sua localização.  
@@ -71,7 +64,7 @@ RF06: O sistema deve permitir que cliente e gerente alterem informações das su
 ---
 
 #Requisito funcional:
-RF07: O sistema deve permitir a visualização de faturamento
+RF06: O sistema deve permitir a visualização de faturamento
 
 #Regra de negócio:
 - Somente gerentes podem acessar o faturamento das filiais pelas quais são responsáveis.
@@ -79,9 +72,10 @@ RF07: O sistema deve permitir a visualização de faturamento
 ---
 
 #Requisito funcional
-RF08: O sistema deve permitir a compra e venda de produtos
+RF07: O sistema deve permitir a compra e venda de produtos
 
 #Regras de negócio:
+- Para comprar um produto, ele deve estar em uma filial próxima à localização desejada pelo cliente.
 - O pedido só pode ser efetuado se tiver algum cartão cadastrado.  
 - O pagamento do pedido pode ser feito por: débito, crédito ou pix
 - Para comprar um produto, é preciso ter conta cadastrada previamente.  
@@ -92,7 +86,7 @@ RF08: O sistema deve permitir a compra e venda de produtos
 ---
 
 #Requisito funcional:
-RF09: O sistema deve permitir a avaliação da compra
+RF08: O sistema deve permitir a avaliação da compra
 
 #Regra de negócio:
 - Para o cliente avaliar a compra, ele precisa ter retirado o pedido da filial.  
@@ -101,7 +95,7 @@ RF09: O sistema deve permitir a avaliação da compra
 ---
 
 #Requisito funcional:
-RF10: O sistema deve permitir a alteração de pedido
+RF9: O sistema deve permitir a alteração de pedido
 
 #Regras de negócio:
 - O cliente pode escolher alterar para: cancelar, trocar ou devolver o pedido.  
