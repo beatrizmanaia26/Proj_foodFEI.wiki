@@ -31,10 +31,10 @@ RF01: O sistema deve permitir o cadastro de gerentes, clientes e filiais
 ---
 
 # Requisito funcional  
-RF02: O sistema deve permitir o cadastro de produtos nas filiais
+RF02: O sistema deve permitir o selecionar os produtos nas filiais
 
 # Regra de negócio:
-- Gerentes só podem cadastrar produtos em suas respectivas filiais se fornecerem nome, ingredientes, preço e imagem.
+- Gerentes só podem cadastrar produtos para, no cadastro das filiais, alterá-los nas suas respectivas filiais se fornecerem nome, ingredientes, preço e imagem.
 
 ---
 
