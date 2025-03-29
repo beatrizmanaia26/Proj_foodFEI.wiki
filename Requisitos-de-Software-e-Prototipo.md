@@ -1,7 +1,7 @@
-#Modelo de processo de software para o desenvolvimento do software.
+# Modelo de processo de software para o desenvolvimento do software.
 Escolhemos o Scrum pois ele define de forma mais detalhada o que deve ser feito e temos experiência usando ele.
 
-#Stakeholders
+# Stakeholders
 gerentes do estabelecimento:
     - tem seu trabalho facilitado ao passo que conseguem cadastrar filiais e produtos, além de ver de maneira organizada os faturamentos de suas filiais, a plataforma também é um local que reúne as indagações dos clientes (solicitação de troca de cancelamento do pedido).
 
@@ -11,16 +11,16 @@ funcionários do estabelecimento:
 clientes:
     - tem um local para fazer seus pedidos de acordo com sua localização atual, ou de preferência, e conseguem interagir com os gerentes por meio de formulários.
 
-#técnica para a coleta de requisitos do seu software:
+# técnica para a coleta de requisitos do seu software:
 Questionário, pois gostaríamos de coletar a maior quantidade de informações dos gerentes de todas as filiais para adequar o aplicativo aos gostos deles.  
 No questionário também é mais fácil de registrar as demandas.
 
 ---
 
-#Requisito funcional  
+# Requisito funcional  
 RF01: O sistema deve permitir o cadastro de gerentes, clientes e filiais
 
-#Regras de negócio:
+# Regras de negócio:
 - Somente gerentes podem cadastrar gerentes e filiais.  
 - Para cadastrar gerentes é preciso informar nome, cpf, filial e senha.  
 - Para cadastrar filiais é necessário fornecer localização, nome e produtos que as filiais terão.  
@@ -29,52 +29,52 @@ RF01: O sistema deve permitir o cadastro de gerentes, clientes e filiais
 
 ---
 
-#Requisito funcional  
+# Requisito funcional  
 RF02: O sistema deve permitir o cadastro de produtos nas filiais
 
-#Regra de negócio:
+# Regra de negócio:
 - Gerentes só podem cadastrar produtos em suas respectivas filiais se fornecerem nome, ingredientes, preço e imagem.
 
 ---
 
-#Requisito funcional:
+# Requisito funcional:
 RF03: Sistema deve permitir a alteração do produto
 
-#Regra de negócio:
+# Regra de negócio:
 - Para alterar o produto, é preciso que o usuário seja o gerente da filial onde ele está cadastrado.
 
 ---
 ---
 
-#Requisito funcional:
+# Requisito funcional:
 RF04: Sistema deve permitir que o usuário cadastre vários cartões
 
-#Regra de negócio:
+# Regra de negócio:
 - O cartão só é cadastrado se seus dados forem válidos.
 
 ---
 
-#Requisito funcional:
+# Requisito funcional:
 RF05: O sistema deve permitir que cliente e gerente alterem informações das suas contas
 
-#Regra de negócio:
+# Regra de negócio:
 - Se você for cliente, só pode alterar informações dos cartões, senha e sua localização.  
 - Se você for gerente, pode alterar a filial que você é responsável, além dos dados necessários (por exemplo, senha).
 
 ---
 
-#Requisito funcional:
+# Requisito funcional:
 RF06: O sistema deve permitir a visualização de faturamento
 
-#Regra de negócio:
+# Regra de negócio:
 - Somente gerentes podem acessar o faturamento das filiais pelas quais são responsáveis.
 
 ---
 
-#Requisito funcional
+# Requisito funcional
 RF07: O sistema deve permitir a compra e venda de produtos
 
-#Regras de negócio:
+# Regras de negócio:
 - Para comprar um produto, ele deve estar em uma filial próxima à localização desejada pelo cliente.
 - O pedido só pode ser efetuado se tiver algum cartão cadastrado.  
 - O pagamento do pedido pode ser feito por: débito, crédito ou pix
@@ -85,19 +85,19 @@ RF07: O sistema deve permitir a compra e venda de produtos
 
 ---
 
-#Requisito funcional:
+# Requisito funcional:
 RF08: O sistema deve permitir a avaliação da compra
 
-#Regra de negócio:
+# Regra de negócio:
 - Para o cliente avaliar a compra, ele precisa ter retirado o pedido da filial.  
 - Caso a avaliação do cliente seja maldosa, o cliente não poderá fazer novas avaliações para qualquer pedido de qualquer filial.
 
 ---
 
-#Requisito funcional:
+# Requisito funcional:
 RF9: O sistema deve permitir a alteração de pedido
 
-#Regras de negócio:
+# Regras de negócio:
 - O cliente pode escolher alterar para: cancelar, trocar ou devolver o pedido.  
 - O cliente só pode alterar o pedido até 5 minutos após ele ser solicitado.  
 - A solicitação do cliente deve ser enviada para aprovação do gerente.  
@@ -109,7 +109,7 @@ RF9: O sistema deve permitir a alteração de pedido
 
 ---
 
-#Requisitos não funcionais:
+# Requisitos não funcionais:
 
 ## RNF01: 
 Sistema deve validar a veracidade das informações (senhas, emails, nome, cpf, endereços, cartões) dos usuários.
