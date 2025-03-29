@@ -15,6 +15,7 @@ clientes:
 Questionário, pois gostaríamos de coletar a maior quantidade de informações dos gerentes de todas as filiais para adequar o aplicativo aos gostos deles.  
 No questionário também é mais fácil de registrar as demandas.
 
+link do questionário: https://docs.google.com/forms/d/1P_V2oG2eAzkQOFBf8IzYqIQ4X2Mip1XfpsnfYGh2n8g/edit
 ---
 
 # Requisito funcional  
