@@ -165,4 +165,6 @@ Sistema deve seguir todas as normas de LGPD para evitar vazamentos de dados de f
 # Telas:
 
 fluxograma no miro: https://miro.com/app/board/uXjVIJMNseU=/
+
+
 telas com navegação no flutterflow: https://app.flutterflow.io/project/food-f-e-i-mlzwla?tab=pageSelector&page=PaginaInicial
