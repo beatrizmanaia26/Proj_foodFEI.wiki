@@ -161,3 +161,8 @@ Sistema deve seguir todas as normas de LGPD para evitar vazamentos de dados de f
 -Eu como gerente quero acessar o faturamento das minhas filiais, porque facilita o monitoramento das faturas.
 
 -Eu como cliente quero poder avaliar minha compra porque facilitaria a melhoria do atendimento do estabelecimento.
+
+# Telas:
+
+fluxograma no miro: https://miro.com/app/board/uXjVIJMNseU=/
+telas com navegação noflutterflow: https://app.flutterflow.io/project/food-f-e-i-mlzwla?tab=pageSelector&page=NotificacoesCliente
