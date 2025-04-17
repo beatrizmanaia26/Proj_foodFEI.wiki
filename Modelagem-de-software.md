@@ -2,18 +2,19 @@
 
 1) Cadastro de gerente
 
-![image](https://github.com/user-attachments/assets/e1d6c5f3-848c-4414-bf33-5f499e461bae)
+![image](https://github.com/user-attachments/assets/37ec3cf7-883c-4c36-b320-e5b7db14d2d1)
 
 
 2) Cadastro da filial
 
-![image](https://github.com/user-attachments/assets/e1b64717-eb1e-4508-8965-22b89845a25f)
+![image](https://github.com/user-attachments/assets/9ff3f0c0-2b89-4b73-99ec-ac486ace6611)
 
 
 3) Cadastro de cliente
 
-![image](https://github.com/user-attachments/assets/25977c03-2b50-4c9f-894d-da6231051422)
+![image](https://github.com/user-attachments/assets/3e3055dc-319b-4c72-9918-88ff06358d79)
 
+----------------
 
 4) Cadastro de produto 
 
@@ -36,4 +37,8 @@
 
 
 8) Alteração do produto
+
+![image](https://github.com/user-attachments/assets/49399048-8f19-4aeb-86ce-37b23268165f)
+
+9)
 
