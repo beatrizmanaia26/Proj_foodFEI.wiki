@@ -3,8 +3,6 @@ Beatriz Manaia Lourenço Berto
 
 Henrique Hodel Babler
 
-Marjorie Luize Martins Costa
-
 Matheus Ferreira de Freitas
 
 # Projeto Food FEI 
@@ -17,7 +15,7 @@ Será mostrado a modelagem dos processos de negócio para o aplicativo.
 ## 1) Cadastro do Gerente
  ### Para cadastrar o Gerente é preciso fornecer o nome, CPF, filial que ele esta associado, e senha. O gerente consegue cadastrar outros gerentes. 
 
-![image](https://github.com/user-attachments/assets/236fcce8-22e8-429d-a743-d68d3c62bda0)
+![image](https://github.com/user-attachments/assets/3f463419-7644-40b9-8127-132378413b6e)
 
 ## 2) Cadastro da filial
  ### Somente o gerente pode cadastrar uma filial, para cadastrar a filial é preciso fornecer localização, nome e produtos que ela terá. Dentro da filiais ocorre o cadastro dos produtos.
