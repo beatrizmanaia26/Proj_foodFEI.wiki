@@ -27,7 +27,8 @@
 
 6) Alteração da conta do cliente
 
-![image](https://github.com/user-attachments/assets/bd39026f-0684-4512-8628-57adba6020ce)
+![image](https://github.com/user-attachments/assets/fe7bddc0-65ae-4a12-b198-d8e23e92c3c0)
+
 
 
 7) Alteração da conta do gerente
