@@ -2,7 +2,7 @@
 
 1) Cadastro de gerente
 
-![image](https://github.com/user-attachments/assets/37ec3cf7-883c-4c36-b320-e5b7db14d2d1)
+![image](https://github.com/user-attachments/assets/e61aab93-6ef1-4037-9d9a-4ec2e3432621)
 
 
 2) Cadastro da filial
