@@ -14,16 +14,15 @@
 
 ![image](https://github.com/user-attachments/assets/3e3055dc-319b-4c72-9918-88ff06358d79)
 
-----------------
 
 4) Cadastro de produto 
 
-![image](https://github.com/user-attachments/assets/89deab1e-1d4a-4edc-b7de-d409e77ba058)
+![image](https://github.com/user-attachments/assets/e775693c-d4a8-4678-88cd-d82dcdc0ca94)
 
 
 5) Cadastro de cartão
 
-![image](https://github.com/user-attachments/assets/6465c37c-9642-40b3-a420-97dedbeeaf0d)
+![image](https://github.com/user-attachments/assets/8f0fe950-c5e8-4b20-a807-297f2657bd1f)
 
 
 6) Alteração da conta do cliente
