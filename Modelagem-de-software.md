@@ -72,5 +72,6 @@ OU
 ![image](https://github.com/user-attachments/assets/0a170054-8fdb-40d1-ad5c-16564dc810ca)
 
 
-# Diagrama de casos de uso (perspectiva de interação)
+# Diagrama de casos de uso (perspectiva de interação) e espacificá-los
 
+# Elaborar o modelo conceitual (perspectiva estrutural)
