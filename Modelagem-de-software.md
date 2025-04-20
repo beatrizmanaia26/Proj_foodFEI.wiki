@@ -64,10 +64,13 @@ OU
 
 13)Alterar pedido gerente
 
-
+![image](https://github.com/user-attachments/assets/b48ea630-072f-4ab5-98b0-7d0c6eaf991d)
 
 
 14)Selecionar localização
 
+![image](https://github.com/user-attachments/assets/0a170054-8fdb-40d1-ad5c-16564dc810ca)
 
+
+# Diagrama de casos de uso (perspectiva de interação)
 
