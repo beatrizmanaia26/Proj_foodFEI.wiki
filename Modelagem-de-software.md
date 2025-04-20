@@ -53,3 +53,21 @@ OU
 ![image](https://github.com/user-attachments/assets/2ae085b0-0ecf-4ff2-b0ed-9d706b52a23c)
 
 11)NPS
+
+![image](https://github.com/user-attachments/assets/5142adc0-57c4-4a5f-888a-93ffce117a5c)
+
+
+12)Alterar pedido cliente
+
+
+
+
+13)Alterar pedido gerente
+
+
+
+
+14)Selecionar localização
+
+
+
