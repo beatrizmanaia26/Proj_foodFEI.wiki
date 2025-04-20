@@ -27,12 +27,12 @@
 
 6) Alteração da conta do cliente
 
-![image](https://github.com/user-attachments/assets/eda977e5-0594-4a10-a2c2-0a8862678b38)
+![image](https://github.com/user-attachments/assets/a9cc7dd6-c1ab-4077-9bc5-7fbd3593e617)
 
 
 7) Alteração da conta do gerente
 
-![image](https://github.com/user-attachments/assets/bde66f63-ea45-4eca-807b-7a850601f8ca)
+![image](https://github.com/user-attachments/assets/5ec83981-05c9-49bd-9730-9168e4a2e9b3)
 
 
 8) Alteração do produto
@@ -50,4 +50,6 @@ OU
 
 10)Processo de venda/compra
 
+![image](https://github.com/user-attachments/assets/2ae085b0-0ecf-4ff2-b0ed-9d706b52a23c)
 
+11)NPS
