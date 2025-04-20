@@ -59,7 +59,7 @@ OU
 
 12)Alterar pedido cliente
 
-
+![image](https://github.com/user-attachments/assets/fd69942e-97a6-40cb-89c8-0984afe72d83)
 
 
 13)Alterar pedido gerente
