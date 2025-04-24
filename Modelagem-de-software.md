@@ -72,4 +72,4 @@
 
 # Elaborar o modelo conceitual (perspectiva estrutural)
 
-![codigo1](./imagens/MR3FN_proj2.png)
+![image](https://github.com/user-attachments/assets/d1d04a0b-5976-4b4c-8d58-eda3fa56ac86)
