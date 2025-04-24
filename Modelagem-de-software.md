@@ -42,10 +42,7 @@
 
 9) Processo de faturamento
 
-![image](https://github.com/user-attachments/assets/297930c1-1255-4ee1-8282-e059df211e74)
-
-OU 
-![image](https://github.com/user-attachments/assets/ea0bc55f-dd82-46b2-8e00-0240a92a9107) (parece mais certo pq setas)
+![image](https://github.com/user-attachments/assets/ea0bc55f-dd82-46b2-8e00-0240a92a9107) 
 
 
 10)Processo de venda/compra
