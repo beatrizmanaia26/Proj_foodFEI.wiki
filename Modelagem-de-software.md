@@ -70,8 +70,7 @@
 
 # Diagrama de casos de uso (perspectiva de interação) e espacificá-los
 
-# Elaborar o modelo conceitual (perspectiva estrutural):
+# Elaborar o modelo conceitual (perspectiva estrutural) e classes de domínio:
 
 ![image](https://github.com/user-attachments/assets/d1d04a0b-5976-4b4c-8d58-eda3fa56ac86)
 
-# Descrever as classes de domínio:
