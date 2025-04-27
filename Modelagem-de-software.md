@@ -77,6 +77,14 @@
 
 # Especificações de casos:
 
+## UC01
+![image](https://github.com/user-attachments/assets/320cbb92-becd-4ab3-830b-3493a5129c07)
+## UC01
 
+## UC01
+
+## UC01
+
+## UC01
 
 # Elaborar o modelo conceitual (perspectiva estrutural)
