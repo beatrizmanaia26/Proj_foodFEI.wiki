@@ -78,13 +78,17 @@
 # Especificações de casos:
 
 ## UC01
-![image](https://github.com/user-attachments/assets/320cbb92-becd-4ab3-830b-3493a5129c07)
-## UC01
-
-## UC01
-
-## UC01
-
-## UC01
-
+![image](https://github.com/user-attachments/assets/2d34c916-822c-4281-874b-f3c431da55e4)
+## UC02
+![image](https://github.com/user-attachments/assets/99c0cd06-bf20-4fd6-9c4d-a02c6d6f9a36)
+## UC03
+![image](https://github.com/user-attachments/assets/340afe49-4c55-4f3e-95d9-1f604eb8a0a7)
+## UC04
+![image](https://github.com/user-attachments/assets/330a5674-2431-49e7-88ce-32e258de7695)
+## UC05
+![image](https://github.com/user-attachments/assets/7c268103-44eb-4366-b82b-9ecf204bf40a)
+## UC06
+![image](https://github.com/user-attachments/assets/11ac57cd-6924-4268-b093-a1afeae405f2)
+## UC07
+![image](https://github.com/user-attachments/assets/437d6775-b13e-4d4f-9581-f82ebe4a5dfc)
 # Elaborar o modelo conceitual (perspectiva estrutural)
