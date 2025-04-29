@@ -74,6 +74,17 @@
 # Diagrama de Casos de uso:
 
 ![image](https://github.com/user-attachments/assets/803384fd-6e20-4b04-a227-4d7a7ec70bb0)
+UC01->usuário(cliente e gerente)
+
+UC03->objeto(produto ,cartão, filial, localização, pedido)
+
+UC04->alterar usuário(cliente, gerente filial apenas confirma os dados cadastrados)
+
+UC05->alterar objeto (produto ,cartão, filial, localização, pedido)
+
+UC06->visualizar objeto (avaliação, faturamento, localização, pedido)
+
+UC07->interação com produto(venda/compra, NPS, avaliações)
 
 # Especificações de casos:
 
