@@ -74,6 +74,7 @@
 # Diagrama de Casos de uso:
 
 ![image](https://github.com/user-attachments/assets/803384fd-6e20-4b04-a227-4d7a7ec70bb0)
+
 UC01->usuário(cliente e gerente)
 
 UC03->objeto(produto ,cartão, filial, localização, pedido)
