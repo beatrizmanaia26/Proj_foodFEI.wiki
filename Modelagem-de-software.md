@@ -91,4 +91,6 @@
 ![image](https://github.com/user-attachments/assets/11ac57cd-6924-4268-b093-a1afeae405f2)
 ## UC07
 ![image](https://github.com/user-attachments/assets/437d6775-b13e-4d4f-9581-f82ebe4a5dfc)
-# Elaborar o modelo conceitual (perspectiva estrutural)
+# Elaborar o modelo conceitual (perspectiva estrutural) e descrever as classes de domínio
+![image](https://github.com/user-attachments/assets/66efe6ba-945a-4d3f-9daf-624827b8b43e)
+
