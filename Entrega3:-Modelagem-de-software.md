@@ -47,7 +47,8 @@
 
 10)Processo de venda/compra
 
-![image](https://github.com/user-attachments/assets/2ae085b0-0ecf-4ff2-b0ed-9d706b52a23c)
+![image](https://github.com/user-attachments/assets/b5c5100a-da42-4d17-91a0-312bff557133)
+
 
 11)NPS
 
