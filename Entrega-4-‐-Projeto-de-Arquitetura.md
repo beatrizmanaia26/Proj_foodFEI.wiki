@@ -8,3 +8,5 @@ O padrão escolhido o de 3 camadas pois acreditamos que fica mais organizado na 
 #3 Projeto de Arquitetura 
 ![image](https://github.com/user-attachments/assets/88de2dc5-f6f8-4371-88c9-dbbeacba061f)
 
+#44 Requisitos Não Funcionais
+
