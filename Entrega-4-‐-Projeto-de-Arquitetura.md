@@ -8,5 +8,24 @@ O padrão escolhido o de 3 camadas pois acreditamos que fica mais organizado na 
 #3 Projeto de Arquitetura 
 ![image](https://github.com/user-attachments/assets/88de2dc5-f6f8-4371-88c9-dbbeacba061f)
 
-#44 Requisitos Não Funcionais
+#4 Requisitos Não Funcionais
 
+RF01 – Cadastro de gerentes, clientes e filiais
+Atende à criação e manutenção de usuários e filiais. É suportado pelos formulários na camada de apresentação, pelas regras de permissão na camada de serviços e pelo banco relacional no repositório. No diagrama arquitetural vê-se a API User ligada diretamente ao banco, garantindo integridade dos cadastros.
+→ RNFs envolvidas: Segurança, Disponibilidade e Manutenibilidade.
+
+RF06 – Visualização de faturamento
+Permite que apenas gerentes consultem relatórios das suas filiais. A política de autorização está no gateway e o serviço de relatórios agrega dados de pedidos no banco analítico. O diagrama mostra o fluxo “Relatórios → Auth → DB”, evidenciando controle de acesso e consultas otimizadas.
+→ RNFs envolvidas: Desempenho, Segurança e Confiabilidade.
+
+RF07 – Compra e venda de produtos
+Cobre todo o ciclo de pedido: consulta de estoque, pagamento (cartão/PIX) e confirmação. O serviço Orders conversa com Estoque para reservar itens e com o gateway de pagamento para atualizar o estado do pedido. Essas trocas assíncronas aparecem no diagrama, garantindo consistência e escalabilidade.
+→ RNFs envolvidas: Escalabilidade, Desempenho e Confiabilidade.
+
+RF08 – Cancelamento / Troca / Devolução
+Cliente solicita a ação no app; o pedido muda para “Cancelamento Solicitado” e aguarda aprovação do gerente no Service Orders. Eventos “PedidoCancelado” devolvem estoque.
+→ RNFs envolvidas: Usabilidade, Confiabilidade e Manutenibilidade.
+
+RF09 – Avaliação NPS dos pedidos
+Após a entrega, o Service NPS envia push para o cliente avaliar (0-10). As notas são salvas em DB NPS e exibidas em dashboards dos gerentes.
+→ RNFs envolvidas: Usabilidade, Desempenho e Escalabilidade.
