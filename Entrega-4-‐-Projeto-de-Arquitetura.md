@@ -6,7 +6,8 @@ Este documento tem como objetivo: mostrar o padrão arquitetural para organizar 
 O padrão escolhido o de 3 camadas pois acreditamos que fica mais organizado na estrutura que seria utilizada para a implementação de um futuro código em (MVC). O modelo de 3 camadas facilita a manutenção, escalabilidade e reutilização, tendo em vista que separa as funcionalidades em camada de apresentação (UI) camada de negócio (lógica de negócio) e camada de dados (persistência) 
 
 # 3 Projeto de Arquitetura 
-![image](https://github.com/user-attachments/assets/88de2dc5-f6f8-4371-88c9-dbbeacba061f)
+![image](https://github.com/user-attachments/assets/0c560463-5d22-4880-8aee-290365a32aaf)
+
 
 # 4 Requisitos Não Funcionais
 
