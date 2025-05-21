@@ -1,14 +1,14 @@
-#1 Objetivo do Documento
+# 1 Objetivo do Documento
 
 Este documento tem como objetivo: mostrar o padrão arquitetural para organizar os componentes do projeto FOOD Fei; elaborar o projeto de arquitetura, identificando os componentes, camadas, serviços e mostrar os relacionamentos entre estes componentes; detalhar os requisitos não funcionais contemplados neste projeto de arquitetura.
 
-#2 Escolha de Padrões Arquiteturais 
-O padrão escolhido o de 3 camadas pois acreditamos que fica mais organizado na estrutura que seria utilizada para a implementação de um futuro código (MVC), o que se encaixa mais com o nosso projeto.
+# 2 Escolha de Padrões Arquiteturais 
+O padrão escolhido o de 3 camadas pois acreditamos que fica mais organizado na estrutura que seria utilizada para a implementação de um futuro código em (MVC). O modelo de 3 camadas facilita a manutenção, escalabilidade e reutilização, tendo em vista que separa as funcionalidades em camada de apresentação (UI) camada de negócio (lógica de negócio) e camada de dados (persistência) 
 
-#3 Projeto de Arquitetura 
+# 3 Projeto de Arquitetura 
 ![image](https://github.com/user-attachments/assets/88de2dc5-f6f8-4371-88c9-dbbeacba061f)
 
-#4 Requisitos Não Funcionais
+# 4 Requisitos Não Funcionais
 
 RF01 – Cadastro de gerentes, clientes e filiais
 Atende à criação e manutenção de usuários e filiais. É suportado pelos formulários na camada de apresentação, pelas regras de permissão na camada de serviços e pelo banco relacional no repositório. No diagrama arquitetural vê-se a API User ligada diretamente ao banco, garantindo integridade dos cadastros.
